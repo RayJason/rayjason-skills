@@ -10,8 +10,8 @@
 | --- | --- | --- | --- |
 | [`harness-agents-md`](harness-agents-md/) | Harness AGENTS.md（英文版） | 英文指令、fallback 与行为契约 | 可用 |
 | [`harness-agents-md-zh-cn`](harness-agents-md-zh-cn/) | 驾驭 AGENTS.md（中文版） | 中文指令、fallback 与行为契约 | 可用 |
-| [`amap-footprint-live`](amap-footprint-live/) | Amap Footprint Live（英文版） | 跨平台零依赖高德旅行足迹 3D 拼图、HTML 预览与 Live 图 MP4 生成器 | 可用 |
-| [`amap-footprint-live-zh-cn`](amap-footprint-live-zh-cn/) | 高德旅行足迹 3D 实况图（中文版） | 独立中文版高德旅行足迹 3D 拼图与微风/翻牌 Live 图 MP4 生成器 | 可用 |
+| [`amap-footprint-live`](amap-footprint-live/) | 高德城市旅行记忆图生成器（英文版） | 基于高德「点亮城市」截图与背景图本地生成 3D 旅行记忆拼图与实况 MP4 | 可用 |
+| [`amap-footprint-live-zh-cn`](amap-footprint-live-zh-cn/) | 高德城市旅行记忆图生成器（中文版） | 独立中文版高德城市旅行记忆图、交互预览与实况动画 MP4 生成器 | 可用 |
 
 新增 Skill 时，在表格中增加一行，并在仓库根目录放置同名 Skill 目录。
 
@@ -31,20 +31,19 @@
 包内刻意不再提供 release 流程、worktree 工具、进度追踪、Schedule 工作流或
 宿主专用 reference 库；能力足够的模型不需要 Skill 重复约束这些内容。
 
-## 高德旅行足迹 3D 实况图
+## 高德城市旅行记忆图生成器
 
-`amap-footprint-live` 是英文版，`amap-footprint-live-zh-cn` 是独立可安装的中文版。
-两者均可直接基于高德地图「点亮城市 / 旅行足迹」截图与背景照片，在本地生成小红书 3:4
-（`1200×1600`）或 9:16 竖屏 3D 旅行足迹拼图、交互式 HTML 预览页与高清 H.264 MP4 视频：
+`amap-footprint-live`（英文版）与 `amap-footprint-live-zh-cn`（中文版）可将高德地图
+「点亮城市」截图与一张背景照片，在 macOS、Windows 与 Linux 上本地生成 3:4（`1200×1600`）
+或 9:16 竖屏 3D 旅行记忆拼图、交互预览页与高清实况 MP4。
 
-- **全平台零依赖：** 支持 macOS、Windows 与 Linux，仅需 Node.js >= 22（或 Bun）与本机
-  Chrome / Microsoft Edge / Chromium，无需 Figma、无需 Swift、无需 `npm install`、无需强制安装
-  `ffmpeg`（内置浏览器 WebCodecs H.264 编码 + 纯 JS fast-start MP4 封装，并支持 `ffmpeg` 自动回退）；
-- **动效编排：** 默认支持卡片落定后由内向外的柔和微风波（`--gust-mode breeze`），亦支持中心对称
-  对角线 360° 翻牌（`--gust-mode flip`）、背景缓慢放大与可复现随机种子；预设与物理细节见
-  [`amap-footprint-live-zh-cn/references/customization-presets.md`](amap-footprint-live-zh-cn/references/customization-presets.md)
-  与 [`amap-footprint-live-zh-cn/docs/motion.md`](amap-footprint-live-zh-cn/docs/motion.md)；
-- **原作者：** [RayJason](https://github.com/RayJason)（小红书 **咕咕怪怪**）。
+| 实况动效预览（Live 动图） | 高清静态效果图 |
+| :---: | :---: |
+| <img src="docs/assets/amap-footprint-live/preview.gif" alt="高德城市旅行记忆图 Live 动效预览" width="280" /> | <img src="docs/assets/amap-footprint-live/cover.jpg" alt="高德城市旅行记忆图高清静态效果图" width="280" /> |
+
+- 自动识别切卡并围绕中心主体构成三层立体记忆墙，默认支持柔和微风拂过（亦支持对角线 360° 翻牌）。
+- 完整用法与预设见 [`amap-footprint-live-zh-cn/README.md`](amap-footprint-live-zh-cn/README.md)
+  或 [`amap-footprint-live/README.md`](amap-footprint-live/README.md)。原作者：[RayJason](https://github.com/RayJason)（小红书 **咕咕怪怪**）。
 
 ## Install
 
@@ -63,7 +62,7 @@ npx skills add RayJason/rayjason-skills --skill harness-agents-md-zh-cn --global
 npx skills add RayJason/rayjason-skills --skill harness-agents-md --global
 ```
 
-安装「高德旅行足迹 3D 实况图」中文版或英文版：
+安装「高德城市旅行记忆图生成器」中文版或英文版：
 
 ```bash
 npx skills add RayJason/rayjason-skills --skill amap-footprint-live-zh-cn --global

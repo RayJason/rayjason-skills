@@ -1,8 +1,7 @@
 #!/usr/bin/env node
 // Source: https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live-zh-cn
 // Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪) | License: MIT
-// Cross-platform (macOS / Windows / Linux), zero-dependency (no Figma, no Swift, no npm packages)
-// generator for Amap Travel Footprint 3D Live Videos.
+// Cross-platform (macOS / Windows / Linux) Amap City Travel Memory Generator.
 // Requires: Node.js >= 22 (or Bun) + local Chrome / Edge / Chromium.
 
 import fs from "node:fs";

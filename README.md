@@ -10,8 +10,8 @@ An open-source collection of Agent Skills for production-grade software delivery
 | --- | --- | --- | --- |
 | [`harness-agents-md`](harness-agents-md/) | Harness AGENTS.md | Faithfully create, review, reorganize, or optimize global and project agent instructions | Available |
 | [`harness-agents-md-zh-cn`](harness-agents-md-zh-cn/) | 驾驭 AGENTS.md（中文版） | Chinese-language package with the same concise fidelity and fallback contract | Available |
-| [`amap-footprint-live`](amap-footprint-live/) | Amap Footprint Live | Cross-platform zero-dependency 3D travel footprint collage, HTML preview, and animated Live Photo MP4 generator from Amap screenshots | Available |
-| [`amap-footprint-live-zh-cn`](amap-footprint-live-zh-cn/) | 高德旅行足迹 3D 实况图（中文版） | Chinese-language standalone package for Amap travel footprint 3D collages and Live Photo MP4s | Available |
+| [`amap-footprint-live`](amap-footprint-live/) | Amap City Travel Memory Generator | Generate 3D travel memory collages, interactive previews, and Live Photo MP4s from Amap screenshots | Available |
+| [`amap-footprint-live-zh-cn`](amap-footprint-live-zh-cn/) | 高德城市旅行记忆图生成器（中文版） | Chinese-language standalone package for generating 3D travel memory collages and Live Photo MP4s | Available |
 
 When adding a skill, add a row to this table and place a directory with the same
 name at the repository root.
@@ -35,23 +35,22 @@ The package deliberately contains no release playbook, worktree utility,
 tracking system, schedule workflow, or host-specific reference library. Capable
 models do not need those policies duplicated in this skill.
 
-## Amap Footprint Live
+## Amap City Travel Memory Generator
 
-`amap-footprint-live` (English) and `amap-footprint-live-zh-cn` (Chinese) generate
-RedNotes-ready 3:4 (`1200×1600`) or 9:16 vertical 3D travel footprint collages,
-interactive HTML previews, and HD H.264 MP4 videos directly from Amap (高德地图)
-"点亮城市 / 旅行足迹" screenshots and a background photo.
+`amap-footprint-live` (English) and `amap-footprint-live-zh-cn` (Chinese) turn
+Amap ("点亮城市") screenshots and a background photo into 3:4 (`1200×1600`) or
+9:16 3D travel memory collages, interactive HTML previews, and HD animated Live
+Photo MP4s locally on macOS, Windows, and Linux.
 
-- **Cross-platform & zero-dependency:** runs locally on macOS, Windows, and Linux
-  using Node.js >= 22 (or Bun) plus local Chrome, Microsoft Edge, or Chromium —
-  no Figma, no Swift, no `npm install`, and no required `ffmpeg` (uses in-browser
-  WebCodecs H.264 + a pure-JS fast-start MP4 muxer, with automatic `ffmpeg` fallback).
-- **Motion choreography:** includes the default centre-out gentle breeze wave
-  (`--gust-mode breeze`), optional mirrored diagonal 360° flip (`--gust-mode flip`),
-  slow background push-in, and reproducible seeded variation. See
-  [`amap-footprint-live/references/customization-presets.md`](amap-footprint-live/references/customization-presets.md)
-  and [`amap-footprint-live/docs/motion.md`](amap-footprint-live/docs/motion.md).
-- **Author:** [RayJason](https://github.com/RayJason) (小红书 **咕咕怪怪**).
+| Live Preview | HD Result |
+| :---: | :---: |
+| <img src="docs/assets/amap-footprint-live/preview.gif" alt="Amap City Travel Memory Live Preview" width="280" /> | <img src="docs/assets/amap-footprint-live/cover.jpg" alt="Amap City Travel Memory Cover" width="280" /> |
+
+- Auto-crops city cards, elevates gold milestone stamps around your photo, and
+  animates them with a gentle centre-out breeze (or optional diagonal 360° flip).
+- See [`amap-footprint-live/README.md`](amap-footprint-live/README.md) or
+  [`amap-footprint-live-zh-cn/README.md`](amap-footprint-live-zh-cn/README.md)
+  for full usage and presets. Author: [RayJason](https://github.com/RayJason) (小红书 **咕咕怪怪**).
 
 ## Install
 
@@ -80,7 +79,7 @@ Its instructions, packaged fallback, evaluations, and contract output are in
 Chinese. It keeps the same narrow activation and does not replace or modify the
 English package.
 
-Install Amap Footprint Live (English or Chinese):
+Install Amap City Travel Memory Generator (English or Chinese):
 
 ```bash
 npx skills add RayJason/rayjason-skills --skill amap-footprint-live --global

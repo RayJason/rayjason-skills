@@ -194,7 +194,7 @@ export function buildPreviewHtml({ layout, bgDataUri, cardsDataUris, config = {}
   window.addEventListener("resize", fitViewport);
   fitViewport();
 
-  // Easing utilities matching Figma Motion physics
+  // Smooth motion easing utilities
   const clamp01 = v => v < 0 ? 0 : v > 1 ? 1 : v;
   const lerp = (a, b, t) => a + (b - a) * t;
   const easeOutCubic = u => 1 - Math.pow(1 - u, 3);
@@ -202,7 +202,7 @@ export function buildPreviewHtml({ layout, bgDataUri, cardsDataUris, config = {}
   const easeQuintOut = u => 1 - Math.pow(1 - u, 5);
   const easeExpoOut = u => u >= 1 ? 1 : 1 - Math.pow(2, -10 * u);
 
-  // Underdamped spring curve calibrated for Figma CUSTOM_SPRING(bounce)
+  // Underdamped spring curve with subtle overshoot
   function easeSpring(u, bounce) {
     if (u <= 0) return 0;
     if (u >= 1) return 1;
