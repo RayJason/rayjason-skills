@@ -1,0 +1,17 @@
+{
+  "name": "amap-footprint-live",
+  "version": "1.1.0",
+  "description": "Zero-dependency cross-platform 3D travel footprint collage and Live Photo MP4 generator from Amap screenshots.",
+  "type": "module",
+  "license": "MIT",
+  "author": "RayJason (https://github.com/RayJason | 小红书: 咕咕怪怪)",
+  "homepage": "https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RayJason/rayjason-skills.git",
+    "directory": "amap-footprint-live"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "amap-footprint-live-zh-cn",
+  "version": "1.1.0",
+  "description": "零依赖跨平台高德地图旅行足迹 3D 拼图与 Live 实况图 MP4 生成器（中文版）。",
+  "type": "module",
+  "license": "MIT",
+  "author": "RayJason (https://github.com/RayJason | 小红书: 咕咕怪怪)",
+  "homepage": "https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live-zh-cn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RayJason/rayjason-skills.git",
+    "directory": "amap-footprint-live-zh-cn"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
