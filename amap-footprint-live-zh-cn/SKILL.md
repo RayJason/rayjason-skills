@@ -47,4 +47,4 @@ homepage: https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-l
 - 说明文档：[README.md](README.md) · [参数预设](references/customization-presets.md) · [动效说明](docs/motion.md)
 - 核心脚本：[scripts/generate.js](scripts/generate.js) · [scripts/extract_frames.js](scripts/extract_frames.js)
 - 所属仓库：[`RayJason/rayjason-skills/amap-footprint-live-zh-cn`](https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live-zh-cn)（英文版：[`amap-footprint-live`](https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live)）
-- 作者与协议：GitHub [RayJason](https://github.com/RayJason) · 小红书 **咕咕怪怪** · [MIT License](LICENSE.txt)（转载或二次分发请保留原作者署名与本仓库路径）
+- 作者与协议：GitHub [RayJason](https://github.com/RayJason) · 小红书 [咕咕怪怪](https://xhslink.com/o/9hrzDN8gO5s) · [MIT License](LICENSE.txt)（转载或二次分发请保留原作者署名与本仓库路径）

@@ -43,5 +43,5 @@ Outputs `footprint_live.mp4`, `footprint_cover.png`, `preview.html`, and `cards_
 
 ## Author & License
 
-- **Author:** GitHub [RayJason](https://github.com/RayJason) · 小红书 **咕咕怪怪**
+- **Author:** GitHub [RayJason](https://github.com/RayJason) · 小红书 [咕咕怪怪](https://xhslink.com/o/9hrzDN8gO5s)
 - **License:** [MIT License](LICENSE.txt)

@@ -1,5 +1,5 @@
 // Source: https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live-zh-cn
-// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪) | License: MIT
+// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪 https://xhslink.com/o/9hrzDN8gO5s) | License: MIT
 // Builds a self-contained HTML5 + CSS 3D interactive preview & deterministic frame renderer.
 import { makeGust, planGust } from "./gust.js";
 

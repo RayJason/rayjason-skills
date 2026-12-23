@@ -1,5 +1,5 @@
 // Source: https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live-zh-cn
-// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪) | License: MIT
+// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪 https://xhslink.com/o/9hrzDN8gO5s) | License: MIT
 // Cross-platform Chrome/Chromium/Edge discovery (macOS / Windows / Linux) and zero-dep CDP WebSocket client.
 
 import fs from "node:fs";

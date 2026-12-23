@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Source: https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live
-// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪) | License: MIT
+// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪 https://xhslink.com/o/9hrzDN8gO5s) | License: MIT
 // Cross-platform (macOS / Windows / Linux) MP4 keyframe extractor using local Chrome/Edge <video> + <canvas>.
 // Usage: node scripts/extract_frames.js <video.mp4> <out_dir> <t1> [t2 ...]
 

@@ -1,5 +1,5 @@
 // Source: https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live-zh-cn
-// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪) | License: MIT
+// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪 https://xhslink.com/o/9hrzDN8gO5s) | License: MIT
 // Pure zero-dependency ISO BMFF (ISO 14496-12 / 14496-15) H.264 AVCC -> fast-start MP4 muxer.
 // Produces QuickTime / iPhone Live Photo / Xiaohongshu / Windows / Linux compatible H.264 MP4s.
 

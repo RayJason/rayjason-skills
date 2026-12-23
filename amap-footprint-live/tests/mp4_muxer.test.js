@@ -1,5 +1,5 @@
 // Source: https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live
-// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪) | License: MIT
+// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪 https://xhslink.com/o/9hrzDN8gO5s) | License: MIT
 import assert from "node:assert/strict";
 import test from "node:test";
 import { muxH264ToMp4 } from "../scripts/mp4_muxer.js";

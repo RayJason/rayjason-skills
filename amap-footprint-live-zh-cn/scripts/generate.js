@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Source: https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live-zh-cn
-// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪) | License: MIT
+// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪 https://xhslink.com/o/9hrzDN8gO5s) | License: MIT
 // Cross-platform (macOS / Windows / Linux) Amap City Travel Memory Generator.
 // Requires: Node.js >= 22 (or Bun) + local Chrome / Edge / Chromium.
 

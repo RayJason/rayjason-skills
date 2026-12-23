@@ -43,7 +43,7 @@
 
 - 自动识别切卡并围绕中心主体构成三层立体记忆墙，默认支持柔和微风拂过（亦支持对角线 360° 翻牌）。
 - 完整用法与预设见 [`amap-footprint-live-zh-cn/README.md`](amap-footprint-live-zh-cn/README.md)
-  或 [`amap-footprint-live/README.md`](amap-footprint-live/README.md)。原作者：[RayJason](https://github.com/RayJason)（小红书 **咕咕怪怪**）。
+  或 [`amap-footprint-live/README.md`](amap-footprint-live/README.md)。原作者：[RayJason](https://github.com/RayJason)（小红书 [咕咕怪怪](https://xhslink.com/o/9hrzDN8gO5s)）。
 
 ## Install
 

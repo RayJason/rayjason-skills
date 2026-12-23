@@ -47,4 +47,4 @@ Generate 3:4 (`1200×1600`) or 9:16 vertical 3D travel memory collages, interact
 - Docs: [README.md](README.md) · [Presets & CLI flags](references/customization-presets.md) · [Motion design](docs/motion.md)
 - Scripts: [scripts/generate.js](scripts/generate.js) · [scripts/extract_frames.js](scripts/extract_frames.js)
 - Repository: [`RayJason/rayjason-skills/amap-footprint-live`](https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live) (Chinese: [`amap-footprint-live-zh-cn`](https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live-zh-cn))
-- Author & License: GitHub [RayJason](https://github.com/RayJason) · 小红书 **咕咕怪怪** · [MIT License](LICENSE.txt) (retain author attribution and repository path on redistribution)
+- Author & License: GitHub [RayJason](https://github.com/RayJason) · 小红书 [咕咕怪怪](https://xhslink.com/o/9hrzDN8gO5s) · [MIT License](LICENSE.txt) (retain author attribution and repository path on redistribution)

@@ -43,5 +43,5 @@ node scripts/generate.js \
 
 ## 作者与开源协议
 
-- **原作者**：GitHub [RayJason](https://github.com/RayJason) · 小红书 **咕咕怪怪**
+- **原作者**：GitHub [RayJason](https://github.com/RayJason) · 小红书 [咕咕怪怪](https://xhslink.com/o/9hrzDN8gO5s)
 - **开源协议**：[MIT License](LICENSE.txt)（使用、修改或二次分发请保留原作者署名及所属仓库路径）

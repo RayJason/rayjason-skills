@@ -1,5 +1,5 @@
 // Source: https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live-zh-cn
-// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪) | License: MIT
+// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪 https://xhslink.com/o/9hrzDN8gO5s) | License: MIT
 // Bake a travelling pressure pulse into each card's timing and physical properties.
 // Only the small plan is embedded in the HTML. Scrubbing and MP4 use the same sampler.
 export function gustOptions(config = {}) {

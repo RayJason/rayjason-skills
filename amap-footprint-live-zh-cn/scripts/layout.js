@@ -1,5 +1,5 @@
 // Source: https://github.com/RayJason/rayjason-skills/tree/main/amap-footprint-live-zh-cn
-// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪) | License: MIT
+// Author: RayJason (GitHub: https://github.com/RayJason | 小红书: 咕咕怪怪 https://xhslink.com/o/9hrzDN8gO5s) | License: MIT
 // Adaptive 3-tier amphitheater layout & motion choreography engine for Amap footprint cards.
 // Designed for any card count (6..100+) and any portrait canvas aspect ratio (3:4, 9:16, etc.).
 

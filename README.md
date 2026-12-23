@@ -50,7 +50,7 @@ Photo MP4s locally on macOS, Windows, and Linux.
   animates them with a gentle centre-out breeze (or optional diagonal 360° flip).
 - See [`amap-footprint-live/README.md`](amap-footprint-live/README.md) or
   [`amap-footprint-live-zh-cn/README.md`](amap-footprint-live-zh-cn/README.md)
-  for full usage and presets. Author: [RayJason](https://github.com/RayJason) (小红书 **咕咕怪怪**).
+  for full usage and presets. Author: [RayJason](https://github.com/RayJason) (小红书 [咕咕怪怪](https://xhslink.com/o/9hrzDN8gO5s)).
 
 ## Install
 
